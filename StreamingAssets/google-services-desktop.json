@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "425550476827",
+    "project_id": "jailbreak-the-final-climb",
+    "storage_bucket": "jailbreak-the-final-climb.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:425550476827:android:fccd740cf55530a394eabe",
+        "android_client_info": {
+          "package_name": "com.genigames.jailbreak.climb"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBxpi0M-ZtxT-d9_aUr3cQ712utDQ2MgNs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

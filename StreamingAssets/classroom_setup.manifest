@@ -1,15 +1,15 @@
 ManifestFileVersion: 0
-CRC: 1943827881
+CRC: 414056368
 Hashes:
   AssetFileHash:
     serializedVersion: 2
-    Hash: 548b844a23e19b7ebf80f4f249829ab7
+    Hash: 35289cfb6894dbfdccb19a758c93adef
   TypeTreeHash:
     serializedVersion: 2
-    Hash: 0bd3c448a52bf685101503501bbebc89
+    Hash: c69e2010edd032a387f9b8f55bcfebe1
   IncrementalBuildHash:
     serializedVersion: 2
-    Hash: 548b844a23e19b7ebf80f4f249829ab7
+    Hash: 35289cfb6894dbfdccb19a758c93adef
 HashAppended: 0
 ClassTypes:
 - Class: 1
@@ -91,8 +91,6 @@ ClassTypes:
 - Class: 114
   Script: {fileID: 11500000, guid: 68e2b3197d94d684eabcb2032366cdce, type: 3}
 - Class: 114
-  Script: {fileID: 11500000, guid: 49405c2fb6ac5554196ce92b547a5cc8, type: 3}
-- Class: 114
   Script: {fileID: 11500000, guid: 64a9a6fe7c5797545b0065b5b68ee59f, type: 3}
 - Class: 114
   Script: {fileID: 11500000, guid: d7023382b59543f4fb284c0816101487, type: 3}
@@ -126,6 +124,8 @@ ClassTypes:
   Script: {fileID: 11500000, guid: 80c5c48fc0793b34094b0f27c4470d6b, type: 3}
 - Class: 114
   Script: {fileID: 11500000, guid: e34b3e3dcc39fd244ae478d2fdd987af, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 1d9835bc48e4212408959b01414c9a46, type: 3}
 - Class: 114
   Script: {fileID: 11500000, guid: d629266a1547693449f8cc25dd9780fa, type: 3}
 - Class: 114
@@ -165,10 +165,6 @@ ClassTypes:
 - Class: 114
   Script: {fileID: 11500000, guid: a1e36eb8defb3764bb8568abc8134cbc, type: 3}
 - Class: 114
-  Script: {fileID: 11500000, guid: 9bac4c5dcc210f04383d58bf27db49c5, type: 3}
-- Class: 114
-  Script: {fileID: 11500000, guid: 756696334c13ef54cb8e6e6e197817e5, type: 3}
-- Class: 114
   Script: {fileID: 40306178, guid: aa0b1eebb5db27a419fa4564bbe5c9c5, type: 3}
 - Class: 114
   Script: {fileID: 11500000, guid: 16e057a17fbd64c4eae1eb773b78e378, type: 3}
@@ -194,8 +190,6 @@ ClassTypes:
   Script: {fileID: 11500000, guid: d8845e572a80cf54d832032fb3f9eb27, type: 3}
 - Class: 114
   Script: {fileID: 11500000, guid: 87daeb160021597458c9c22d44584e0d, type: 3}
-- Class: 114
-  Script: {fileID: 11500000, guid: 46a4f0b7d33cb3e49bc03796239c7097, type: 3}
 - Class: 114
   Script: {fileID: 11500000, guid: 628ef9b0c7e4fd24db54868035e11237, type: 3}
 - Class: 114
@@ -253,8 +247,6 @@ ClassTypes:
 - Class: 114
   Script: {fileID: 11500000, guid: 36ca40a4e65fa96479d43819cdd59be9, type: 3}
 - Class: 114
-  Script: {fileID: 11500000, guid: b64da815388bb4349868d58fe3984333, type: 3}
-- Class: 114
   Script: {fileID: 11500000, guid: b1c8f89059c0a40ce9ab92178ea8d5d7, type: 3}
 - Class: 114
   Script: {fileID: 11500000, guid: 0d950e23220245d468464f3519ff1c5d, type: 3}
@@ -283,8 +275,6 @@ ClassTypes:
 - Class: 114
   Script: {fileID: 11500000, guid: 9afac86f33f9f444d8f6ade5d57ab8e2, type: 3}
 - Class: 114
-  Script: {fileID: 11500000, guid: cc398db66a1e969409aaa70081bee45f, type: 3}
-- Class: 114
   Script: {fileID: 11500000, guid: 41e15ea3287fd2b41aae40a6de001f4e, type: 3}
 - Class: 114
   Script: {fileID: 11500000, guid: 0372b1c5c3bf07b4f938e6d922e02227, type: 3}
@@ -311,7 +301,7 @@ ClassTypes:
 - Class: 114
   Script: {fileID: 11500000, guid: ff7903a2ccc59df41965646c4150c61f, type: 3}
 - Class: 114
-  Script: {fileID: 11500000, guid: 1d9835bc48e4212408959b01414c9a46, type: 3}
+  Script: {fileID: 11500000, guid: e49d6752202aeb14596eeb20a9c11acb, type: 3}
 - Class: 114
   Script: {instanceID: 0}
 - Class: 115
@@ -365,4 +355,5 @@ ClassTypes:
 SerializeReferenceClassIdentifiers: []
 Assets:
 - Assets/Scenes/Classroom Setup.unity
-Dependencies: []
+Dependencies:
+- E:/JailbreakGoingUp/Exports/JailBreakCore_Final/AssetBundles/WebGL/skins

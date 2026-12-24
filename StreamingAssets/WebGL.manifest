@@ -1,7 +1,29 @@
 ManifestFileVersion: 0
-CRC: 1088231106
+CRC: 3414394299
 AssetBundleManifest:
   AssetBundleInfos:
     Info_0:
       Name: classroom_setup
+      Dependencies:
+        Dependency_0: skins
+    Info_1:
+      Name: lvl_1
+      Dependencies: {}
+    Info_2:
+      Name: lvl_2
+      Dependencies: {}
+    Info_3:
+      Name: lvl_3
+      Dependencies: {}
+    Info_4:
+      Name: lvl_4v1
+      Dependencies: {}
+    Info_5:
+      Name: lvl_4v2
+      Dependencies: {}
+    Info_6:
+      Name: lvl_5
+      Dependencies: {}
+    Info_7:
+      Name: skins
       Dependencies: {}
